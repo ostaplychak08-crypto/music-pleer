@@ -1,0 +1,6 @@
+{
+  "name": "Музика — Liquid Glass",
+  "description": "Повноцінний музичний плеєр у стилі Apple Music з дизайном Liquid Glass, імпортом локальних файлів та підтримкою ID3-тегів.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
